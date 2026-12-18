@@ -10,7 +10,7 @@ import WeaknessDetector from './WeaknessDetector'
 
 import './App.css'
 
-const API_URL = 'http://localhost:5001/api/sessions'
+const API_URL = 'https://smart-study-planner-ypeo.onrender.com/api/sessions'
 
 function App() {
   const [user, setUser] = useState(() => {

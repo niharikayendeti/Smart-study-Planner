@@ -1,7 +1,7 @@
 
 import { useState } from 'react';
 
-const API_URL = 'http://localhost:5001/api';
+const API_URL = 'https://smart-study-planner-ypeo.onrender.com/api';
 
 function Auth({ onLogin }) {
   const [isLogin, setIsLogin] = useState(true);
