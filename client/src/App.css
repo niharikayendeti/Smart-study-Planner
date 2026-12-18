@@ -1,0 +1,549 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #25243a;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  color: #5b4bdb;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+header p {
+  color: #777;
+  font-size: 16px;
+}
+
+.dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 250px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: #5b4bdb;
+  font-size: 32px;
+}
+
+.study-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 850px;
+  margin: 0 auto 30px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.study-section h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  width: 100%;
+}
+
+button {
+  padding: 13px;
+  background: #5b4bdb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4536bd;
+}
+
+.study-section p {
+  color: #666;
+  padding: 10px 0;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 20px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+}
+
+.session-card {
+  background: #f9f9ff;
+  border: 1px solid #e0defa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.session-card h3 {
+  color: #5b4bdb;
+  margin-bottom: 12px;
+}
+
+.session-card p {
+  color: #555;
+  margin: 5px 0;
+}
+
+.session-card button {
+  margin-top: 12px;
+  margin-right: 10px;
+  width: auto;
+  padding: 10px 18px;
+}
+
+.session-card button:last-child {
+  background: #e74c3c;
+}
+
+.session-card button:last-child:hover {
+  background: #c0392b;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.dark-mode .card,
+.dark-mode .study-section,
+.dark-mode .session-card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark-mode input,
+.dark-mode select {
+  background-color: #333;
+  color: white;
+  border: 1px solid #666;
+}
+
+.dark-mode button {
+  background-color: #444;
+  color: white;
+}
+
+.progress-card {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4caf50;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+/* Weekly Study Report */
+.weekly-day {
+  margin: 15px 0;
+}
+
+.weekly-day p {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.weekly-day .progress-track {
+  width: 100%;
+  height: 14px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.weekly-day .progress-fill {
+  height: 100%;
+  background: #2196f3;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.dark-mode .weekly-day .progress-track {
+  background: #444;
+}
+
+/* Daily Study Goal */
+.study-section input[type="number"] {
+  max-width: 250px;
+  margin: 12px 0;
+}
+
+.study-section .progress-track {
+  width: 100%;
+  height: 14px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.study-section .progress-fill {
+  height: 100%;
+  background: #4caf50;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.dark-mode .study-section .progress-track {
+  background: #444;
+}
+
+/* Study Analytics Dashboard */
+.study-section .dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.study-section .dashboard .card {
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.study-section .weekly-day {
+  margin: 18px 0;
+}
+
+.study-section .weekly-day .progress-track {
+  height: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.study-section .weekly-day .progress-fill {
+  background: #2196f3;
+  transition: width 0.4s ease;
+}
+
+/* Session Completion Chart */
+.completion-chart {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.chart-bar {
+  width: 100%;
+  height: 25px;
+  background: #e74c3c;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.chart-completed {
+  height: 100%;
+  background: #2ecc71;
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.dark-mode .completion-chart {
+  background: #1e1e1e;
+  color: white;
+}
+
+
+/* =================================
+   PASTEL THEME
+================================= */
+
+body {
+  background: #fff8fc;
+}
+
+.app {
+  background: linear-gradient(135deg, #fff4f8, #f1f0ff, #effcf7);
+  color: #49415f;
+}
+
+header h1 {
+  color: #9b78c8;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #f0e2f5;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(170, 140, 190, 0.12);
+}
+
+.card h2 {
+  color: #a17bc5;
+}
+
+.study-section {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #f1e3f5;
+  border-radius: 22px;
+  box-shadow: 0 6px 20px rgba(170, 140, 190, 0.10);
+}
+
+button {
+  background: #b69ad9;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #9876c5;
+  transform: translateY(-2px);
+}
+
+input {
+  border: 1px solid #e6d8ef;
+  border-radius: 12px;
+}
+
+/* =================================
+   HORIZONTAL CAROUSEL
+================================= */
+
+.carousel-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px auto;
+}
+
+.carousel-nav button {
+  background: #f5eafa;
+  color: #765b91;
+  padding: 12px 22px;
+}
+
+.carousel-nav button.active {
+  background: #b69ad9;
+  color: white;
+}
+
+.carousel-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+  padding: 10px;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.carousel-controls button {
+  min-width: 110px;
+}
+
+.carousel-indicator {
+  color: #9876c5;
+  font-weight: bold;
+}
+
+/* Mobile support */
+@media (max-width: 600px) {
+  .app {
+    padding: 15px;
+  }
+
+  .carousel-nav {
+    gap: 7px;
+  }
+
+  .carousel-nav button {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .carousel-slide {
+    padding: 5px;
+  }
+}
+
+/* Horizontal Carousel */
+
+.carousel-nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 30px auto;
+}
+
+.carousel-nav button {
+  background: #e9e4ff;
+  color: #5b4bdb;
+  padding: 13px 25px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.carousel-nav button.active {
+  background: #5b4bdb;
+  color: white;
+}
+
+.carousel-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+  padding: 20px;
+}
+
+.carousel-slide > h2,
+.carousel-slide > p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 25px auto;
+}
+
+.carousel-indicator {
+  font-weight: bold;
+  color: #5b4bdb;
+}
+
+.carousel-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.header-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+/* Pastel Theme */
+
+.carousel-slide .study-section {
+  background: #fffaff;
+  border: 1px solid #eee3fa;
+}
+
+.carousel-slide .card {
+  background: #f4efff;
+}
+
+.dark-mode .carousel-slide .study-section {
+  background: #1e1e1e;
+}
+
+.dark-mode .carousel-slide .card {
+  background: #292438;
+}
+
+@media (max-width: 600px) {
+  .carousel-slide {
+    padding: 10px;
+  }
+
+  .carousel-nav {
+    gap: 8px;
+  }
+
+  .carousel-nav button {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+
+  .carousel-controls {
+    gap: 12px;
+  }
+}
+
+

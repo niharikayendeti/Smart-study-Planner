@@ -1,0 +1,91 @@
+
+.weakness-detector {
+  padding: 25px;
+  color: #37304f;
+}
+
+.weakness-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.weakness-heading h2 {
+  color: #7655c8;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.weakness-heading p {
+  color: #777;
+}
+
+.weakness-summary {
+  background: #ffe8ef;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.weakness-summary h3 {
+  font-size: 32px;
+  color: #d65b87;
+}
+
+.weakness-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.05);
+}
+
+.weakness-card h3 {
+  color: #7655c8;
+  margin-bottom: 12px;
+}
+
+.weakness-card h4 {
+  margin: 20px 0 10px;
+}
+
+.weakness-progress {
+  height: 13px;
+  background: #eee8f8;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.weakness-progress div {
+  height: 100%;
+  background: linear-gradient(90deg, #f3a2bb, #a78bfa);
+  border-radius: 20px;
+}
+
+.weakness-topic {
+  background: #f8f4ff;
+  padding: 12px;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+
+.weakness-recommendation {
+  background: #e9f8ef;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 18px;
+}
+
+.weakness-empty {
+  background: #f0eaff;
+  padding: 35px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .weakness-detector {
+    padding: 12px;
+  }
+}

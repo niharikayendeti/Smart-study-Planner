@@ -1,0 +1,85 @@
+
+.knowledge-map {
+  padding: 25px;
+  color: #37304f;
+}
+
+.knowledge-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.knowledge-heading h2 {
+  color: #7655c8;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.knowledge-heading p {
+  color: #777;
+}
+
+.knowledge-empty {
+  background: #f0eaff;
+  padding: 35px;
+  text-align: center;
+  border-radius: 18px;
+}
+
+.knowledge-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.knowledge-group {
+  width: 100%;
+  max-width: 650px;
+  padding: 22px;
+  background: #f8f4ff;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.knowledge-subject {
+  display: inline-block;
+  background: #dcd0ff;
+  color: #493477;
+  padding: 15px 25px;
+  border-radius: 14px;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.knowledge-connector {
+  color: #9475e5;
+  font-size: 28px;
+  margin: 10px;
+}
+
+.knowledge-topics {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.knowledge-topic {
+  background: white;
+  border: 1px solid #e2d7ff;
+  padding: 13px 18px;
+  border-radius: 12px;
+  color: #59477e;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 600px) {
+  .knowledge-map {
+    padding: 12px;
+  }
+
+  .knowledge-group {
+    padding: 15px;
+  }
+}
